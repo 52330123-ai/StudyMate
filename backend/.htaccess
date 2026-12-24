@@ -1,0 +1,5 @@
+# If the whole backend folder is uploaded into a web root, never serve secrets.
+Options -Indexes
+<FilesMatch "^\.env|\.log$">
+    Require all denied
+</FilesMatch>

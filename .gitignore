@@ -1,0 +1,17 @@
+# secrets and local data
+backend/.env
+backend/storage/*
+!backend/storage/.gitkeep
+!backend/storage/.htaccess
+*.log
+*.jks
+*.keystore
+key.properties
+
+# build output
+app/build/
+app/.dart_tool/
+dist/
+
+# course handout (not part of the source code)
+*.docx
